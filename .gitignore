@@ -1,0 +1,19 @@
+# User data & logs
+game-dir.txt
+options.ini
+data/
+cache/
+logs/
+*.log
+
+# Large runtime binaries & archives (attach to GitHub Releases instead)
+builds/
+mods/
+release-packages/
+*.zip
+*.exe
+*.dll
+*.dxil
+*.interface
+*.views
+!SDK Build Launcher.exe
